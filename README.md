@@ -4,7 +4,7 @@
 
 ---
 
-15+ years building backend systems that scale. Specialized in Golang, AWS, event-driven architecture, and distributed systems. Currently in Berlin working at Gymondo (7NXT Group), architecting event-driven microservices — from real-time ETL pipelines processing ~80k events/hour to serverless API gateways serving Web, iOS, and Android.
+16+ years building backend systems that scale. Specialized in Golang, AWS, event-driven architecture, and distributed systems. Currently in Berlin working at Gymondo (7NXT Group), architecting event-driven microservices — from real-time ETL pipelines processing ~80k events/hour to serverless API gateways serving Web, iOS, and Android.
 
 ### Tech I work with daily
 
